@@ -1,4 +1,9 @@
-"""Minimal verified demo for Acoustics Recommender."""
+"""Demo for Acoustics Recommender."""
+
+import pathlib
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
 import acoustics_recommender
 
